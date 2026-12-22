@@ -29,7 +29,9 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts",
-    "lib/mongodb.js"
+    "lib/mongodb.js",
+    "app/layout.js",
+    "app/page.js"
   ],
   "exclude": ["node_modules"]
 }
